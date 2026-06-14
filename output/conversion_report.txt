@@ -1,0 +1,8 @@
+フォーマット変換レポート
+====================================
+- 入力行数       : 6 行
+- 変換成功行数   : 3 行
+- エラー行数     : 3 行
+- 出力CSV        : logistics_import.csv
+- エラーCSV      : error_rows.csv
+- 確認用Excel    : conversion_result.xlsx

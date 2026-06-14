@@ -1,0 +1,4 @@
+﻿order_id,order_date,customer_name,postal_code,address,phone,sku,item_name,quantity,unit_price,desired_delivery_date,payment_method,line_total
+ORD-1001,2026-06-01,山田 太郎,1000001,東京都千代田区千代田1-1,0312345678,S-001,タオルセット,2,1800,2026-06-05,credit_card,3600
+ORD-1002,2026-06-01,鈴木 花子,1500002,東京都渋谷区渋谷2-2,09011112222,S-002,コーヒー豆,1,2400,2026-06-06,cash_on_delivery,2400
+ORD-1003,2026-06-02,佐藤 一郎,5300001,大阪府大阪市北区梅田3-3,0633334444,S-003,紅茶セット,3,1600,2026-06-07,bank_transfer,4800

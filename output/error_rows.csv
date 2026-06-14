@@ -1,0 +1,4 @@
+﻿error_reason,order_id,order_date,customer_name,postal_code,address,phone,sku,item_name,quantity,unit_price,desired_delivery_date,payment_method,line_total
+配送希望日が空または不正,ORD-1004,2026-06-02,田中 美咲,4600002,愛知県名古屋市中区丸の内4-4,0525556666,S-004,ギフト箱,1,500,,credit_card,500
+数量が0以下,ORD-1005,2026-06-03,高橋 健,6048006,京都府京都市中京区5-5,0757778888,S-005,洗剤セット,0,1200,2026-06-08,credit_card,0
+配送希望日が空または不正,ORD-1006,2026-06-03,渡辺 さくら,5640052,大阪府吹田市6-6,09099990000,S-006,靴下,5,800,,cash_on_delivery,4000
